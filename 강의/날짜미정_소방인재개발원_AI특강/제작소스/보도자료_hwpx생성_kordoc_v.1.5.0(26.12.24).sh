@@ -6,3 +6,4 @@
 set -e
 npx kordoc generate "$1" -o "$3" --preset press --image-dir "$2" --font gothic
 npx kordoc validate "$3"
+python3 "$(dirname "$0")/hwpx그림잘림수정_v.1.0.0(26.12.24).py" "$3" "${3%.hwpx}_fixed.hwpx"
